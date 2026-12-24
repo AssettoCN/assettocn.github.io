@@ -1,0 +1,23 @@
+order: 1046
+owners: ["iemnm5"]
+initials: "i"
+tint: "--color-accent-300"
+ink: "--color-accent-900"
+avatar: "/images/authors/iemnm5.jpg"
+name:
+  zh: "iemnm5"
+  en: "iemnm5"
+handle: "@iemnm5"
+skills:
+  zh:
+    - "插件"
+  en:
+    - "App"
+bio:
+  zh: "业余玩家，偶然做了个AC插件"
+  en: "Just a rookie player who happened to make an Assetto Corsa App."
+links:
+  - { platform: bilibili, url: "https://space.bilibili.com/402325144" }
+  - { platform: afdian, url: "https://ifdian.net/a/iemnm5" }
+  - { platform: patreon, url: "https://www.patreon.com/iemnm5" }
+  - { platform: github, url: "http://github.com/iemnm5" }

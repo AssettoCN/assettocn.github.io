@@ -1,0 +1,14 @@
+order: 1049
+owners: ["1234rfv"]
+authorId: "masaier-shikong"
+type: "tool"
+version: "v1.0"
+updated: "2027-01"
+title:
+  zh: "AC PIT 神力科莎全能工具"
+  en: "AC PIT – All-in-One Assetto Corsa Tool"
+desc:
+  zh: "AC PIT 是神力科莎玩家自制的全能工具：调教台（选车选风格，一键推荐参数并写进游戏）、工坊（3D 涂装 / 换发动机 / 轮毂贴图，可还原）、社区（国内模组站聚合）、下载器（一键下载并安装到 Content Manager，需代理）、管理（多选删除 / 按名字找 / 卡牌视图）、打包（调教存档或整车包分享）。激活码免费，支持 7 天试用。"
+  en: "AC PIT is an all-in-one Assetto Corsa tool built by an AC player: setup helper (pick a car and driving style, get recommended values written into the game), workshop (3D livery editor, reversible engine swaps, wheel textures), aggregated mod community, one-click mod downloader/installer for Content Manager (proxy required), mod manager (multi-select delete, search, card view) and packing (share setups or full car packs). Free activation codes with a 7-day trial."
+cover: "/images/works/ac-pit.jpg"
+link: "https://www.bilibili.com/video/BV1gwSJz7E18"

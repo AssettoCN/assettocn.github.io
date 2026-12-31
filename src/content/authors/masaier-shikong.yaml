@@ -1,0 +1,23 @@
+order: 1048
+owners: ["1234rfv"]
+initials: "马"
+tint: "--color-accent-200"
+ink: "--color-accent-900"
+name:
+  zh: "马塞尔失控"
+  en: "Marcel"
+handle: "@masaier-shikong"
+skills:
+  zh:
+    - "游戏工具"
+    - "AI 辅助开发"
+    - "模组管理"
+  en:
+    - "Game tools"
+    - "AI-assisted dev"
+    - "Mod management"
+bio:
+  zh: "B 站 UP 主「马塞尔失控」，神力科莎玩家，用 AI 独立开发了 AC 全能工具 AC PIT（调教台 / 3D 涂装 / 换发动机 / 模组社区 / 下载器 / 管理 / 打包）。"
+  en: "Bilibili creator \"马塞尔失控\" (Marcel), Assetto Corsa player and solo developer of AC PIT — an all-in-one AC tool covering setup helper, 3D livery editor, engine swap, mod community/downloader, mod manager and packing."
+links:
+  - { platform: bilibili, url: "https://space.bilibili.com/3493083670907545" }
